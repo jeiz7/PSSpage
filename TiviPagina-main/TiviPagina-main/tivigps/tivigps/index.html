@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <!-- basic -->
+      <meta charset="utf-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <!-- mobile metas -->
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="viewport" content="initial-scale=1, maximum-scale=1">
+      <!-- site metas -->
+      <title>TiviGPS</title>
+      <meta name="keywords" content="">
+      <meta name="description" content="">
+      <meta name="author" content="">
+      <!-- bootstrap css -->
+      <link rel="stylesheet" href="css/bootstrap.min.css">
+      <!-- style css -->
+      <link rel="stylesheet" href="css/style.css">
+      <!-- Responsive-->
+      <link rel="stylesheet" href="css/responsive.css">
+      <!-- fevicon -->
+      <link rel="icon" href="images/fevicon.png" type="image/gif" />
+      <!-- Scrollbar Custom CSS -->
+      <link rel="stylesheet" href="css/jquery.mCustomScrollbar.min.css">
+      <!-- Tweaks for older IEs-->
+      <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/2.1.5/jquery.fancybox.min.css" media="screen">
+
+   </head>
+   <!-- body -->
+   <body class="main-layout">
+      <!-- loader  -->
+      <div class="loader_bg">
+         <div class="loader"><img src="images/loading.gif" alt="#" /></div>
+      </div>
+      <!-- end loader -->
+      <div id="mySidepanel" class="sidepanel">
+         <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">×</a>
+         <a href="index.html">Principal</a>
+         <a href="#about">Información</a>
+         <a href="#service">Servicios</a>
+         <a href="#vehicles">Nuestra Plataforma</a>
+         <a href="#contact">Contacto</a>
+      </div>
+      <!-- header -->
+      <header>
+         <!-- header inner -->
+         <div class="header">
+            <div class="container-fluid">
+               <div class="row">
+                  <div class="col-md-4 col-sm-4">
+                     <div class="logo">
+                        <a href="index.html"><img src="images/logo.png" style="width: 130px;" height="130px" alt="#" /></a>
+                     </div>
+                  </div>
+                  <div class="col-md-8 col-sm-8">
+                     <div class="right_bottun">
+                        <ul class="conat_info d_none ">
+                        </ul>
+                        <button class="openbtn" onclick="openNav()"><img src="images/menu_icon.png" alt="#"/></button> 
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </header>
+      <!-- end header inner -->
+      <!-- end header -->
+      <!-- banner -->
+      <section class="banner_main">
+         <div id="banner1" class="carousel slide banner_slide" data-ride="carousel">
+            <ol class="carousel-indicators">
+               <li data-target="#banner1" data-slide-to="0" class="active"></li>
+               <li data-target="#banner1" data-slide-to="1"></li>
+               <li data-target="#banner1" data-slide-to="2"></li>
+            </ol>
+            <div class="carousel-inner">
+               <div class="carousel-item active">
+                  <div class="container-fluid">
+                     <div class="carousel-caption">
+                        <div class="row">
+                           <div class="col-md-7 col-lg-5">
+                              <div class="text-bg">
+                                 <h1>¿En busca de un GPS?</h1>
+                                 <span>En TiviGPS te ofrecemos los mejores planes y servicios de monitoreo GPS para tu vehículo o flotilla, no esperes más y contactate con nosotros</span>
+                              </div>
+                           </div>
+                           <div class="col-md-12 col-lg-7">
+                              <div class="row">
+                                 <div class="col-md-6">
+                                    <div class="ban_track">
+                                       <figure><img src="images/track.png" alt="#"/></figure>
+                                    </div>
+                                 </div>
+                                 <div class="col-md-6">
+                                    <form class="transfot">
+                                       <div class="col-md-12">
+                                          <span>servicio Profesional</span>                                          
+                                       </div>
+                                       <div class="col-md-12">
+                                          <input class="transfot_form" placeholder="Localidad" type="text" name="Location">
+                                       </div>
+                                       <div class="col-md-12">
+                                          <input class="transfot_form" placeholder="Email" type="text" name="Email">
+                                       </div>
+                                       <div class="col-md-12">
+                                          <input class="transfot_form" placeholder="Número de contacto" type="text" name="Contact Number">
+                                       </div>
+                                       <div class="col-md-12">
+                                          <button class="get_now">Enviar</button>
+                                       </div>
+                                    </form>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="carousel-item">
+                  <div class="container-fluid">
+                     <div class="carousel-caption">
+                        <div class="row">
+                           <div class="col-md-7 col-lg-5">
+                              <div class="text-bg">
+                                 <h1>El mejor GPS de Honduras</h1>
+                                 <span>No te quedes sin cotizar el tuyo porque en TiviTrace la seguridad de tu vehículo y flotilla es nuestra prioridad</span>                                
+                              </div>
+                           </div>
+                           <div class="col-md-12 col-lg-7">
+                              <div class="row">
+                                 <div class="col-md-6">
+                                    <div class="ban_track">
+                                       <figure><img src="images/track.png" alt="#"/></figure>
+                                    </div>
+                                 </div>
+                                 <div class="col-md-6">
+                                    <form class="transfot">
+                                       <div class="col-md-12">
+                                          <span>Servicio Profesional</span>
+                                       </div>
+                                       <div class="col-md-12">
+                                          <input class="transfot_form" placeholder="Localidad" type="text" name="Location">
+                                       </div>
+                                       <div class="col-md-12">
+                                          <input class="transfot_form" placeholder="Email" type="text" name="Email">
+                                       </div>
+                                       <div class="col-md-12">
+                                          <input class="transfot_form" placeholder="Número de contacto" type="text" name="Contact Number">
+                                       </div>
+                                       <div class="col-md-12">
+                                          <button class="get_now">Enviar</button>
+                                       </div>
+                                    </form>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <a class="carousel-control-prev" href="#banner1" role="button" data-slide="prev">
+            <i class="fa fa-angle-left" aria-hidden="true"></i>
+            </a>
+            <a class="carousel-control-next" href="#banner1" role="button" data-slide="next">
+            <i class="fa fa-angle-right" aria-hidden="true"></i>
+            </a>
+         </div>
+      </section>
+      <!-- end banner -->
+
+      <!-- about section -->
+<!-- SECCIÓN "ABOUT US" CON VIDEO Y FONDO -->
+   <div id="about" class="about">
+   <div class="container">
+      <div class="row d_flex">
+         <!-- COLUMNA VIDEO + FONDO -->
+         <div class="col-md-6">
+         <div class="video-overlay-container">
+            <!-- Imagen de fondo tipo rombo -->
+            <img src="images/about.png" alt="About Background" class="background-image" />
+
+            <!-- Video encima -->
+            <video autoplay muted loop playsinline class="overlay-video">
+               <source src="video/gps.mp4" type="video/mp4" />
+               Tu navegador no soporta video HTML5.
+            </video>
+         </div>
+         </div>
+
+      <!-- COLUMNA TEXTO -->
+      <div class="col-md-6">
+        <div class="titlepage">
+          <h2>Información</h2>
+          <p>
+            TiviTrace es una empresa de tecnología con soluciones innovadoras en rastreo GPS y 
+            desarrollo de sistemas. Brindamos confianza, control y monitoreo en tiempo real para empresas y particulares.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+      <!-- about section -->
+
+      <!-- service section -->
+      <div id="service" class="service">
+         <div class="container">
+            <div class="row">
+               <div class="col-md-10 offset-md-1">
+                  <div class="titlepage">
+                     <h2>Nuestros Servicios</h2>
+                     <p>Nuestros servicios TiviGPS:</p>
+                  </div>
+               </div>
+            </div>
+            <div class="row">
+               <div class="col-md-12">
+                  <div class="service_main">
+                     <div class="service_box blu_colo">
+                        <i><img src="images/ser1.png" width="80px" height="80px" alt="#"/></i>
+                        <h4>Rastreo de vehículo 24/7</h4>
+                     </div>
+                     <div class="service_box blu_colo">
+                        <i><img src="images/ser2.png" width="80px" height="80px" alt="#"/></i>
+                        <h4>Resportes de exceso de velocidad</h4>
+                     </div>
+                     <div class="service_box blu_colo">
+                        <i><img src="images/ser3.png" width="80px" height="80px" alt="#"/></i>
+                        <h4>Ubicación en tiempo real</h4>
+                     </div>
+                     <div class="service_box blu_colo">
+                        <i><img src="images/ser4.png" width="90px" height="90px" alt="#"/></i>
+                        <h4>Reporte de geocercas</h4>
+                     </div>
+                     <div class="service_box blu_colo">
+                        <i><img src="images/ser5.png" width="80px" height="80px" alt="#"/></i>
+                        <h4>Servicio de monitoreo</h4>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- end service section -->
+      <!-- vehicles section -->
+      <section id="vehicles" class="vehicles">
+         <div class="container">
+            <div class="row">
+               <div class="col-md-12">
+                  <div class="titlepage">
+                     <h2>Nuestra plataforma</h2>
+                     <p>Nuestra plataforma de TiviCore</p>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <div id="veh" class="carousel slide" data-ride="carousel">
+            <ol class="carousel-indicators">
+               <li data-target="#veh" data-slide-to="0" class="active"></li>
+               <li data-target="#veh" data-slide-to="1"></li>
+               <li data-target="#veh" data-slide-to="2"></li>
+            </ol>
+            <div class="carousel-inner">
+               <div class="carousel-item active">
+                  <div class="container">
+                     <div class="carousel-caption">
+                        <div class="row">
+                           <div class="col-md-4">
+                              <div class="vehicles_truck">
+                                 <figure><img src="images/img1.png" alt="#"/></figure>
+                              </div>
+                           </div>
+                           <div class="col-md-4">
+                              <div class="vehicles_truck">
+                                 <figure><img src="images/img1.png" alt="#"/></figure>
+                              </div>
+                              <h3 class="blac_co">Truck</h3>
+                           </div>
+                           <div class="col-md-4">
+                              <div class="vehicles_truck">
+                                 <figure><img src="images/img3.png" alt="#"/></figure>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="carousel-item">
+                  <div class="container">
+                     <div class="carousel-caption">
+                        <div class="row">
+                           <div class="col-md-4">
+                              <div class="vehicles_truck">
+                                 <figure><img src="images/img1.png" alt="#"/></figure>
+                              </div>
+                           </div>
+                           <div class="col-md-4">
+                              <div class="vehicles_truck">
+                                 <figure><img src="images/img2.png" alt="#"/></figure>
+                              </div>
+                              <h3 class="blac_co">Truck</h3>
+                           </div>
+                           <div class="col-md-4">
+                              <div class="vehicles_truck">
+                                 <figure><img src="images/img3.png" alt="#"/></figure>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="carousel-item">
+                  <div class="container">
+                     <div class="carousel-caption">
+                        <div class="row">
+                           <div class="col-md-4">
+                              <div class="vehicles_truck">
+                                 <figure><img src="images/img1.png" alt="#"/></figure>
+                              </div>
+                           </div>
+                           <div class="col-md-4">
+                              <div class="vehicles_truck">
+                                 <figure><img src="images/img2.png" alt="#"/></figure>
+                              </div>
+                              <h3 class="blac_co">Truck</h3>
+                           </div>
+                           <div class="col-md-4">
+                              <div class="vehicles_truck">
+                                 <figure><img src="images/img3.png" alt="#"/></figure>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <a class="carousel-control-prev" href="#veh" role="button" data-slide="prev">
+            <i class="fa fa-angle-left" aria-hidden="true"></i>
+            </a>
+            <a class="carousel-control-next" href="#veh" role="button" data-slide="next">
+            <i class="fa fa-angle-right" aria-hidden="true"></i>
+            </a>
+         </div>
+         <div class="container">
+            <div class="row">
+               <div class="col-md-12">
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- end vehicles section -->
+
+      <!-- choose section -->
+<div class="choose">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-12">
+        <div class="titlepage">
+          <h2>¿Porqué escogernos?</h2>
+        </div>
+      </div>
+   </div>
+<div class="row align-items-center">
+   <div class="col-md-6">
+      <div class="choose_box">
+         <i><img src="images/why1.png"/></i>
+           <h3>Nuestra visión</h3>
+            <p>Expandir el mercado de GPS a nivel nacional con tecnología de punta y plataformas inteligentes como TiviGPS.</p>
+         </div>
+      <div class="choose_box">
+   <i><img src="images/why1.png"/></i>
+<h3>Vehículo seguro</h3>
+   <p>Desde monitoreo en tiempo real hasta reportes personalizados de tu vehículo, todo con una interfaz intuitiva.</p>
+      </div>
+         </div>
+           <div class="video-wrapper">
+        <video autoplay muted loop playsinline class="video-circular">
+      <source src="video/tivibot.mp4" type="video/mp4"/>Tu navegador no soporta video HTML5.</video>
+   </div>
+</div>
+   </div>
+     </div>
+       </div>
+     </div>
+   </div>
+      <!-- end choose section -->
+      <!--  footer -->
+      <footer></footer>
+            <div class="copyright">
+               <div class="container">
+                  <div class="row">
+                     <div class="col-md-12">
+                        <p>© TiviTrace</p>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </footer>
+      <!-- end footer -->
+      <!-- Javascript files-->
+      <script src="js/jquery.min.js"></script>
+      <script src="js/popper.min.js"></script>
+      <script src="js/bootstrap.bundle.min.js"></script>
+      <script src="js/jquery-3.0.0.min.js"></script>
+      <!-- sidebar -->
+      <script src="js/jquery.mCustomScrollbar.concat.min.js"></script>
+      <script src="js/custom.js"></script>
+      <script>
+         function openNav() {
+           document.getElementById("mySidepanel").style.width = "250px";
+         }
+         
+         function closeNav() {
+           document.getElementById("mySidepanel").style.width = "0";
+         }
+      </script>
+   </body>
+</html>
+

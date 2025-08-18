@@ -1,0 +1,247 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #ffffff;
+  margin: 0;
+  padding: 0;
+}
+
+#chatbot-button {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #092a55;
+  color: white;
+  font-size: 24px;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  text-align: center;
+  line-height: 60px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+
+#chatbot-box {
+  position: fixed;
+  bottom: 90px;
+  right: 20px;
+  width: 300px;
+  height: 420px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 1000;
+}
+
+.hidden {
+  display: none !important;
+}
+
+#chatbot-header {
+  background: #092a55;
+  color: white;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+}
+
+#chatbot-header {
+  position: relative; 
+}
+
+/* Asegura que el botón de cerrar esté en la esquina */
+#chatbot-header #close-bot {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 16px;
+}
+
+.avatar-container {
+  position: relative;
+  width: 40px;
+  height: 40px;
+}
+
+.avatar-container img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.avatar-container .online-dot {
+  position: absolute;
+  bottom: 2px;
+  right: 1px;
+  width: 10px;
+  height: 10px;
+  background-color: #00ff00;
+  border: 1px solid white;
+  border-radius: 50%;
+}
+
+.bot-name {
+  font-size: 14px;
+  font-weight: bold;
+  display: flex;
+  flex-direction: column;
+}
+
+.status-text {
+  font-size: 11px;
+  font-weight: normal;
+  color: #b9fbc0;
+  margin-top: -3px;
+}
+
+#chatbot-header span#close-bot {
+  cursor: pointer;
+}
+
+#chatbot-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #f1f1f1;
+  padding: 10px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+#chatlog {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 5px;
+  scrollbar-width: thin;
+}
+
+#chatlog::-webkit-scrollbar {
+  width: 6px;
+}
+
+#chatlog::-webkit-scrollbar-thumb {
+  background-color: #aaa;
+  border-radius: 3px;
+}
+
+/* Video */
+#chatlog video {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+/* Mensajes */
+.bot-message,
+.user-message {
+  margin: 5px 0;
+  padding: 8px 10px;
+  border-radius: 20px;
+  max-width: 80%;
+  word-break: break-word;
+}
+
+.bot-message {
+  background-color: #e5e5e5;
+}
+
+.user-message {
+  background-color: #092a55;
+  color: white;
+  margin-left: auto;
+}
+
+/* BOTONES ESTILO TRACEY */
+.buttons-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 4%;
+  justify-content: center;
+  padding: 8px 0;
+  background: transparent;
+  border: none;
+  margin: 0;
+}
+
+.buttons-wrapper button {
+  width: 48%;
+  background-color: transparent;
+  color: #092a55;
+  border: 2px solid #092a55;
+  padding: 8px 10px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 500;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: normal;
+  word-break: break-word;
+  line-height: 1.2;
+}
+
+.buttons-wrapper button:hover {
+  background-color: #092a55;
+  color: white;
+}
+
+/* Entrada */
+.user-input {
+  display: flex;
+  margin-top: 10px;
+}
+
+.user-input input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 5px 0 0 5px;
+  border: none;
+}
+
+.user-input button {
+  padding: 8px 12px;
+  background-color: #092a55;
+  color: white;
+  border: none;
+  border-radius: 0 5px 5px 0;
+  cursor: pointer;
+}
+
+/* Animación 3 puntos */
+.typing {
+  display: flex;
+  gap: 5px;
+  padding: 8px 10px;
+  background-color: #e5e5e5;
+  border-radius: 10px;
+  width: fit-content;
+  margin: 5px 0;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background-color: #666;
+  border-radius: 50%;
+  animation: blink 1.4s infinite;
+}
+
+.dot:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.dot:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes blink {
+  0% { opacity: 0.2; }
+  20% { opacity: 1; }
+  100% { opacity: 0.2; }
+}
